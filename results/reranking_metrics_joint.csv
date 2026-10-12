@@ -1,0 +1,2 @@
+model,recall@5,recall@10,mrr@10,ndcg@10
+BGE-reranker-v2-m3 (Joint),0.8167,0.8667,0.675,0.7107

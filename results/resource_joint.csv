@@ -1,0 +1,2 @@
+model,parameters,model_size_mb,ram_mb,vram_mb,load_time_sec,latency_p50_ms,latency_p95_ms,throughput_qps
+BGE-reranker-v2-m3 (Joint),567755777,2165.82,681.13,0.0,15.63,45916.4,48790.23,0.02

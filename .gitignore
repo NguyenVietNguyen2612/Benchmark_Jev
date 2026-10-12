@@ -1,0 +1,28 @@
+# Virtual Environment
+.venv/
+env/
+venv/
+ENV/
+
+# Model Checkpoints (Heavy binary weights)
+checkpoints/
+
+# External cloned repos (Use ./setup_repos.sh to clone)
+repos/
+
+# Logs & temporary files
+logs/
+*.log
+scratch/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
